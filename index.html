@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#120d0b">
 <meta name="robots" content="noindex">
-<title>Тайник · квест в четырёх осколках</title>
+<title>Тайник для Ани · квест в четырёх осколках</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=PT+Mono&family=PT+Serif:ital@0;1&display=swap" rel="stylesheet">
@@ -158,10 +158,10 @@
 
   <!-- ПРОЛОГ -->
   <section class="scene" id="s-intro">
-    <div class="kicker">Пролог</div>
+    <div class="kicker">Пролог · для Ани</div>
     <h1>Тайник</h1>
-    <p class="lead">Ты нашёл этот код не случайно. В этой комнате кое-что спрятано — <em>для тебя</em>.</p>
-    <p>Место тайника охраняет загадка. Её разбили на четыре осколка и раздали четырём испытаниям. Пройди их — и осколки сложатся в одну фразу.</p>
+    <p class="lead">Аня, ты нашла этот код не случайно. В этой комнате кое-что спрятано — <em>специально для тебя</em>.</p>
+    <p>Место тайника охраняет загадка. Её разбили на четыре осколка и раздали четырём испытаниям. Пройди их — и осколки сложатся в одну фразу. Ты справишься, мы в тебя верим.</p>
     <p class="muted">Совет: играть лучше со звуком. Прогресс сохраняется, можно закрыть страницу и вернуться.</p>
     <div class="row" style="margin-top:22px"><button onclick="go('s1')">Начать</button></div>
   </section>
@@ -320,7 +320,7 @@
 
   <!-- РАЗГАДКА -->
   <section class="scene" id="reveal">
-    <div class="kicker">Горячо!</div>
+    <div class="kicker">Горячо, Аня!</div>
     <svg class="radiator" viewBox="0 0 300 200" aria-hidden="true">
       <g id="waves"></g>
       <g id="fins"></g>
@@ -338,7 +338,7 @@
    Тексты закодированы в base64, чтобы ответ не бросался в глаза при просмотре кода.
    Чтобы поменять финальную надпись — замените строки FINAL на свои (через btoa(unescape(encodeURIComponent('текст')))). */
 const FRAG = ["0KMg0L3QtdGRINC10YHRgtGMINGA0ZHQsdGA0LAsINC90L4g0L3QtdGCINGB0LXRgNC00YbQsC4=","0JfQuNC80L7QuSDQvtC90LAg0LPQvtGA0Y/Rh9C10LUg0LLRgdC10YUsINCwINC70LXRgtC+0Lwg0YXQvtC70L7QtNC90LAsINC60LDQuiDQutCw0LzQtdC90Ywu","0J/QviDQvdC+0YfQsNC8INC+0L3QsCDRgdGC0YPRh9C40YIsINGF0L7RgtGPINGDINC90LXRkSDQvdC10YIg0YDRg9C6Lg==","0JbQuNCy0ZHRgiDQvtC90LAg0L/QvtC0INC+0LrQvdC+0Lwg0Lgg0L3QuNC60YPQtNCwINC90LUg0YPRhdC+0LTQuNGCLg=="];
-const FINAL = ["0J/QvtGB0LzQvtGC0YDQuCDQvdCwINCx0LDRgtCw0YDQtdGO","0KLQviwg0YfRgtC+INGB0L/RgNGP0YLQsNC90L4sINC20LTRkdGCINGC0LXQsdGPINGA0Y/QtNC+0Lwg0YEg0L3QtdC5LiDQl9Cw0LPQu9GP0L3QuCDQt9CwINC90LXRkSwg0L/QvtC0INC90LXRkSDigJQg0Lgg0LLQvdC40LzQsNGC0LXQu9GM0L3QviDQv9C+0YHQvNC+0YLRgNC4Lg=="];
+const FINAL = ["0J/QvtGB0LzQvtGC0YDQuCDQvdCwINCx0LDRgtCw0YDQtdGO","0KLRiyDRgdC/0YDQsNCy0LjQu9Cw0YHRjCwg0JDQvdGPISDQotC+LCDRh9GC0L4g0YHQv9GA0Y/RgtCw0L3Qviwg0LbQtNGR0YIg0YLQtdCx0Y8g0YDRj9C00L7QvCDRgSDQvdC10LkuINCX0LDQs9C70Y/QvdC4INC30LAg0L3QtdGRLCDQv9C+0LQg0L3QtdGRIOKAlCDQuCDQstC90LjQvNCw0YLQtdC70YzQvdC+INC/0L7RgdC80L7RgtGA0Lgu"];
 const CIPHER = "Ъ ФММ МШЩГ ЧМИЧЗ, ФХ ФМЩ ШМЧЛЭЗ";
 const H = {p1:"14oj30w", code:"xnbqvk", w3:"1jdntyc", bat:"9rpelh", rad:"1ts16nh", otop:"b8nnbd", batk:"1xmdyei"};
 
@@ -499,11 +499,11 @@ const WRONG = {
   "кот":"Кот спит рядом с ней. Но это не он.",
   "кошка":"Кошка спит рядом с ней. Но это не она."
 };
-const COLD = ["Холодно.","Прохладно. Перечитай строки ещё раз.","Даже не тепло.","Мимо. Посмотри вокруг себя."];
+const COLD = ["Холодно.","Прохладно. Перечитай строки ещё раз.","Даже не тепло.","Мимо, Аня. Посмотри вокруг себя."];
 let tries = 0;
 function check5(){
   const v = norm($("#a5").value);
-  if (!v) return fail($("#a5"), $("#m5"), "Ответь хоть что-нибудь.");
+  if (!v) return fail($("#a5"), $("#m5"), "Аня, ответь хоть что-нибудь.");
   for (let i = 0; i < v.length; i++) {
     if (h(v.slice(i,i+8)) === H.batk) return fail($("#a5"), $("#m5"), "Горячо-горячо! Но не та, что в пульте. Большая. Тёплая.");
   }
